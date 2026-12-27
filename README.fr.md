@@ -54,7 +54,7 @@ L'assistant n'écrit jamais dans le dossier patient sans validation explicite du
 
 **Fonctionnement**
 
-- La demande du médecin (ex. *« poids 15 kg, taille 115 cm, fièvre avec otite moyenne aiguæ… »*) est transformée en plan d'actions structuré.
+- La demande du médecin (ex. *« poids 15 kg, taille 115 cm, fièvre avec otite moyenne aiguë… »*) est transformée en plan d'actions structuré.
 - Des **garde-fous déterministes côté serveur** détectent les conflits, comme une allergie connue face à une ordonnance proposée — avant toute écriture, avec **0 appel LLM** supplémentaire.
 - Le médecin voit chaque acte sous forme de carte cochable, peut retirer n'importe quel élément, puis exécute explicitement le plan.
 - Tous les actes exécutés sont tracés dans le dossier patient ; rien n'est prescrit ou enregistré à l'insu du médecin.
